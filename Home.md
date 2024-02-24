@@ -14,9 +14,11 @@
 
 ## ソフトウェアアーキテクチャ
 
-[https://github.com/ANorimu/Calculator/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88](こちらを参照してください)
+[こちらを参照してください](https://github.com/ANorimu/Calculator/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88)
 
 ## ドメイン設計
+
+[こちらを参照してください](https://github.com/ANorimu/Calculator/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%88)
 
 
 
